@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "wardenvisuals",
+  "version": "${version}",
+  "name": "Warden Visuals",
+  "description": "Pulse-style aesthetic visuals with Sea/Warden accent colors for 1.21.11.",
+  "authors": ["WardenDev"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.wardenvisuals.WardenVisualsClient"
+    ]
+  },
+  "mixins": [
+    "wardenvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
